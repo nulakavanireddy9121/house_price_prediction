@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+    color: #222;
+}
+
+header {
+    background: #172b4d;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+.hero {
+    height: 400px;
+    background:
+    linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1400");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff9f43;
+    color: white;
+    padding: 13px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.predict {
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.predict h2, .houses h2 {
+    margin-bottom: 12px;
+    font-size: 30px;
+}
+
+.calculator {
+    background: white;
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #ddd;
+    text-align: left;
+}
+
+.calculator label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.calculator input,
+.calculator select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.calculator button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: #172b4d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.calculator button:hover {
+    background: #ff9f43;
+}
+
+#result {
+    margin-top: 20px;
+    color: #16834b;
+    text-align: center;
+}
+
+.houses {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.house-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.house-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #ddd;
+    text-align: left;
+    padding-bottom: 20px;
+}
+
+.house-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.house-card h3,
+.house-card p {
+    margin: 12px 15px;
+}
+
+.house-card h3:last-child {
+    color: #16834b;
+}
+
+footer {
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .house-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}

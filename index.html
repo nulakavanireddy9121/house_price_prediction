@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Price Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>🏠 HomePrice</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#predict">Predict Price</a>
+        <a href="#houses">Houses</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h1>Find Your Dream Home</h1>
+        <p>Discover beautiful houses and estimate their prices.</p>
+        <a href="#predict" class="btn">Predict House Price</a>
+    </div>
+</section>
+
+<section class="predict" id="predict">
+    <h2>House Price Prediction</h2>
+    <p>Enter your house size to estimate its price.</p>
+
+    <div class="calculator">
+        <label>House Size (in square feet)</label>
+        <input type="number" id="size"
+               placeholder="Example: 1200" min="1">
+
+        <label>Select Location</label>
+        <select id="location">
+            <option value="3500">Hyderabad</option>
+            <option value="2800">Medchal</option>
+            <option value="2500">Nalgonda</option>
+        </select>
+
+        <button onclick="predictPrice()">Predict Price</button>
+
+        <h3 id="result">Estimated price will appear here</h3>
+    </div>
+</section>
+
+<section class="houses" id="houses">
+    <h2>Available Houses</h2>
+    <p>Explore our featured properties.</p>
+
+    <div class="house-container">
+
+        <div class="house-card">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700"
+                 alt="Modern house">
+            <h3>Modern Family House</h3>
+            <p>Size: 1200 sq.ft</p>
+            <p>Bedrooms: 3</p>
+            <h3>₹42,00,000</h3>
+        </div>
+
+        <div class="house-card">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700"
+                 alt="Luxury house">
+            <h3>Luxury Independent House</h3>
+            <p>Size: 1800 sq.ft</p>
+            <p>Bedrooms: 4</p>
+            <h3>₹63,00,000</h3>
+        </div>
+
+        <div class="house-card">
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=700"
+                 alt="Beautiful house">
+            <h3>Beautiful Family Home</h3>
+            <p>Size: 1500 sq.ft</p>
+            <p>Bedrooms: 3</p>
+            <h3>₹52,50,000</h3>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 HomePrice Predictor | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
